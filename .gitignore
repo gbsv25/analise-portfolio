@@ -1,0 +1,9 @@
+*.csv 
+*.xlsx 
+*.xls 
+*.db 
+*.sqlite 
+*.env 
+__pycache__/ 
+.DS_Store 
+dados_reais/
